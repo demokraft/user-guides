@@ -1,0 +1,104 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "demoKraft AI",
+  "logo": {
+    "dark": "/logo/demokraft-dark.svg",
+    "light": "/logo/demokraft-light.svg"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#F5A000",
+    "light": "#F5C842",
+    "dark": "#E8630A",
+    "background": {
+      "dark": "#0d1230"
+    }
+  },
+  "topbarLinks": [
+    {
+      "name": "Support",
+      "url": "mailto:support@demokraft.ai"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "Start Free Trial",
+    "url": "https://app.demokraft.ai/signup"
+  },
+  "tabs": [
+    {
+      "name": "User Guide",
+      "url": "/"
+    }
+  ],
+  "anchors": [
+    {
+      "name": "Website",
+      "icon": "globe",
+      "url": "https://demokraft.ai"
+    },
+    {
+      "name": "Contact Support",
+      "icon": "envelope",
+      "url": "mailto:support@demokraft.ai"
+    }
+  ],
+  "navigation": [
+    {
+      "group": "Getting Started",
+      "pages": [
+        "introduction",
+        "getting-started/quickstart",
+        "getting-started/account-setup",
+        "getting-started/free-trial"
+      ]
+    },
+    {
+      "group": "AI Studio",
+      "pages": [
+        "ai-studio/overview",
+        "ai-studio/recording-and-upload",
+        "ai-studio/ai-script-enhancement",
+        "ai-studio/ai-voiceover",
+        "ai-studio/visual-effects",
+        "ai-studio/multilingual-support",
+        "ai-studio/templates",
+        "ai-studio/exporting-content"
+      ]
+    },
+    {
+      "group": "AI Hub",
+      "pages": [
+        "ai-hub/overview",
+        "ai-hub/sharing-modes",
+        "ai-hub/ai-demo-agent",
+        "ai-hub/lead-intelligence",
+        "ai-hub/access-control",
+        "ai-hub/custom-branding",
+        "ai-hub/analytics"
+      ]
+    },
+    {
+      "group": "Integrations",
+      "pages": [
+        "integrations/overview",
+        "integrations/hubspot",
+        "integrations/salesforce",
+        "integrations/slack",
+        "integrations/calendly",
+        "integrations/zapier"
+      ]
+    },
+    {
+      "group": "Account & Billing",
+      "pages": [
+        "account/plans-and-pricing",
+        "account/managing-seats",
+        "account/billing"
+      ]
+    }
+  ],
+  "footerSocials": {
+    "linkedin": "https://linkedin.com/company/demokraft-ai",
+    "website": "https://demokraft.ai"
+  }
+}
